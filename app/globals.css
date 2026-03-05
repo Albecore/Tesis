@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-[#0a0c12] via-[#0e141c] to-[#0b0f17] text-white antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-[rgba(18,25,35,0.75)] backdrop-blur-md border border-[rgba(66,86,105,0.25)] shadow-xl rounded-3xl;
+  }
+  
+  .glass-card-light {
+    @apply bg-[rgba(25,35,45,0.6)] backdrop-blur-sm border border-[rgba(80,100,120,0.2)] shadow-lg;
+  }
+  
+  .badge-ica {
+    @apply bg-green-900/60 text-green-100 px-4 py-1.5 rounded-full text-sm font-semibold border border-green-500/40;
+  }
+  
+  .unit-selected {
+    @apply bg-cyan-900/40 px-3 py-1.5 rounded-full border border-cyan-500/50 flex items-center gap-2 w-fit;
+  }
+  
+  .detail-row {
+    @apply flex justify-between items-center bg-black/20 p-3 rounded-xl;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  }
+}
